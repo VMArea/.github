@@ -14,12 +14,14 @@ VMArea is a cloud hosting provider. Fixed monthly prices in your currency, no lo
 ## Open source
 
 - [`app-recipes`](https://github.com/VMArea/app-recipes): hardened one-shot installers for 14 open-source apps on Ubuntu 24.04.
-- `vmarea-js`: a TypeScript SDK and the `vmarea` CLI for the public API. Coming soon.
+- [`cloud-images`](https://github.com/VMArea/cloud-images): tested, signed cloud images for KVM/QEMU with cloud-init, rebuilt monthly.
+- `@vmarea/sdk`: a TypeScript SDK and the `vmarea` CLI for the public API. Coming soon, with a Python SDK after it.
 
 ## Links
 
 - Website: [vmarea.com](https://vmarea.com)
-- Docs: [vmarea.com/docs](https://vmarea.com/docs)
+- Developer docs: [docs.vmarea.com](https://docs.vmarea.com)
+- Status: [uptime.vmarea.com](https://uptime.vmarea.com)
 - Contact: [hello@vmarea.com](mailto:hello@vmarea.com)
 
 VMArea is operated by RENEWBYTE LABS LTD, United Kingdom.
