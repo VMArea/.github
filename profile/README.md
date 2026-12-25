@@ -1,27 +1,26 @@
 # VMArea
 
-Cloud servers that just run.
+Sandboxes for AI agents, runners for GitHub Actions, and cloud servers. One account, one balance.
 
-VMArea is a cloud hosting provider. Fixed monthly prices in your currency, no long-term contract, and a server that stays in the location you pick.
+- **[Agent sandboxes](https://vmarea.com/en/sandboxes/)**: a virtual machine per agent, billed per second. Works with the E2B SDK: set two environment variables and keep your code.
+- **[CI runners](https://vmarea.com/en/runners/)** (beta): GitHub Actions jobs, a fresh machine for each.
+- **[Cloud VMs](https://vmarea.com/en/vms/)**: Linux and Windows servers by the month.
 
-- **Cloud VPS**: Linux and Windows servers by the month, on NVMe storage.
-- **Dedicated servers**: whole machines for heavy, steady work.
-- **One-click apps**: popular apps, ready on first boot.
-- **Firewalls**: stateful, default-deny inbound, with rules you control.
-- **Snapshots and backups**: restore points and daily copies.
-- **API and webhooks**: a REST API with scoped keys and signed webhook events, in early access.
+```bash
+npm i @vmarea/sdk     # TypeScript
+pip install vmarea    # Python
+```
 
-## Open source
+## Repositories
 
-- [`app-recipes`](https://github.com/VMArea/app-recipes): hardened one-shot installers for 14 open-source apps on Ubuntu 24.04.
-- [`cloud-images`](https://github.com/VMArea/cloud-images): tested, signed cloud images for KVM/QEMU with cloud-init, rebuilt monthly.
-- `@vmarea/sdk`: a TypeScript SDK and the `vmarea` CLI for the public API. Coming soon, with a Python SDK after it.
+| Repository | What it is |
+|---|---|
+| [`sdks`](https://github.com/VMArea/sdks) | TypeScript and Python clients for the VMArea API |
+| [`mcp-server`](https://github.com/VMArea/mcp-server) | MCP server: sandboxes, CI and servers from any MCP client |
+| [`cache`](https://github.com/VMArea/cache) | Drop-in replacement for `actions/cache` |
+| [`cloud-images`](https://github.com/VMArea/cloud-images) | Tested, signed cloud images for KVM and QEMU |
+| [`app-recipes`](https://github.com/VMArea/app-recipes) | Installers for self-hosted apps on Ubuntu 24.04 |
 
-## Links
+[Documentation](https://docs.vmarea.com) · [Pricing](https://vmarea.com/en/pricing/) · [Status](https://uptime.vmarea.com) · [hello@vmarea.com](mailto:hello@vmarea.com)
 
-- Website: [vmarea.com](https://vmarea.com)
-- Developer docs: [docs.vmarea.com](https://docs.vmarea.com)
-- Status: [uptime.vmarea.com](https://uptime.vmarea.com)
-- Contact: [hello@vmarea.com](mailto:hello@vmarea.com)
-
-VMArea is operated by RENEWBYTE LABS LTD, United Kingdom.
+VMArea is operated by RENEWBYTE LABS LTD.

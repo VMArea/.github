@@ -21,4 +21,4 @@ We aim to acknowledge your report within 3 business days, send a triage update w
 
 We do not currently run a paid bug-bounty programme.
 
-The full policy, including safe harbour for good-faith research, is at [vmarea.com/legal/disclosure](https://vmarea.com/legal/disclosure).
+How we protect the platform: [vmarea.com/en/security](https://vmarea.com/en/security/).
