@@ -1,13 +1,17 @@
 # Contributing
 
-Thanks for helping improve VMArea's open-source projects.
+Issues and pull requests are welcome in every VMArea repository. If the repository has its own `CONTRIBUTING.md`, that one says how to build and test it.
 
-- **Bugs and ideas**: open an issue in the relevant repository. Include what you expected, what happened, and steps to reproduce.
-- **Pull requests**: keep each one small and focused on a single change. Open an issue first for anything larger, so we can agree the approach before you spend time on it.
-- **Tests and docs**: update them alongside the code they cover.
-- **Licence**: contributions are accepted under the licence of the repository you are contributing to.
-- **Security issues**: do not open a public issue. Follow [SECURITY.md](SECURITY.md).
+## Issues
 
-Everyone taking part is expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+Say what you expected, what happened and how to repeat it. Include the version. Remove API keys and other secrets from logs before you post them.
 
-Questions: [hello@vmarea.com](mailto:hello@vmarea.com).
+Do not open an issue for a security problem. Follow the [security policy](SECURITY.md).
+
+## Pull requests
+
+- Open an issue first for anything larger than a small fix, so we can agree on the approach before you spend time on it.
+- Keep each pull request to one change, and update the tests and docs that belong to it.
+- Your contribution is licensed under the license of the repository.
+
+Please follow the [code of conduct](CODE_OF_CONDUCT.md). For questions, write to [hello@vmarea.com](mailto:hello@vmarea.com).

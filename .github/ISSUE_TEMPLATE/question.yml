@@ -1,0 +1,14 @@
+name: Question or idea
+description: Ask how something works, or suggest a change.
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to do?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried or read so far?

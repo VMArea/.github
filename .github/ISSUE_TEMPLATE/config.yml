@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://docs.vmarea.com
+    about: Guides, limits and the API reference.
+  - name: Account or billing question
+    url: https://vmarea.com/en/contact/
+    about: Write to hello@vmarea.com. Please do not post account details here.
+  - name: Security problem
+    url: https://github.com/VMArea/.github/blob/main/SECURITY.md
+    about: Write to security@vmarea.com. Please do not open a public issue.
+  - name: Service status
+    url: https://status.vmarea.com
+    about: See whether there is a known problem right now.

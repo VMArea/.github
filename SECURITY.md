@@ -1,24 +1,30 @@
 # Security policy
 
-If you believe you have found a security vulnerability in a VMArea repository or in VMArea-operated systems, email [security@vmarea.com](mailto:security@vmarea.com). Please do not open a public issue, post on social media, or raise it in a support ticket before we have had a chance to respond.
+If you find a security problem in a VMArea repository or service, write to [security@vmarea.com](mailto:security@vmarea.com). Please do not open a public issue or post about it before we have had a chance to respond.
 
 ## What to include
 
-- A clear description of the issue and its potential impact.
-- Step-by-step reproduction instructions.
-- The repository, version, system or endpoint affected (for example a specific API path or dashboard feature).
-- Optionally, a name or handle you would like credited, or a request to remain anonymous.
+- What the problem is and what an attacker could do with it
+- Steps to reproduce it
+- The repository and version, or the address of the service
+- The name you want to be credited with, if any
 
 ## Scope
 
-In scope: the code in this organisation's repositories, the public API at `api.vmarea.com`, the customer dashboard and other web properties operated directly by VMArea.
+In scope are the code in this organization's repositories, the API at `api.vmarea.com`, the dashboard and other websites that VMArea operates.
 
-Out of scope: servers operated by customers and the software running on them, social engineering, physical attacks, denial-of-service testing against production, unvalidated scanner output, and vulnerabilities in third-party services (please report those to the vendor).
+Out of scope:
 
-## What to expect
+- customers' servers and the software on them
+- social engineering and physical attacks
+- denial-of-service tests against production
+- scanner output that nobody has checked
+- problems in third-party services; please report those to the vendor
 
-We aim to acknowledge your report within 3 business days, send a triage update within 7 business days, and agree a disclosure timeline with you. We will credit you in any advisory we publish unless you prefer to remain anonymous.
+## What happens next
 
-We do not currently run a paid bug-bounty programme.
+We aim to confirm your report within 3 business days and to tell you our assessment within 7 business days. We then agree on a date for publishing. We credit you in any advisory we publish, unless you prefer to stay anonymous.
 
-How we protect the platform: [vmarea.com/en/security](https://vmarea.com/en/security/).
+We do not have a paid bug bounty program.
+
+You can read how we protect the platform at [vmarea.com/en/security](https://vmarea.com/en/security/).
